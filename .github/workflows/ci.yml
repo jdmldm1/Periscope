@@ -60,7 +60,7 @@ jobs:
   e2e:
     name: End-to-end (kind, non-blocking)
     needs: quality
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     continue-on-error: true
     permissions:
       contents: read
