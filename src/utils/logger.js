@@ -1,6 +1,11 @@
 const pino = require('pino');
 let usePretty = false;
-if (process.env.NODE_ENV !== 'production' && !('pkg' in process)) {
+if (
+    process.env.NODE_ENV !== 'production' &&
+    process.env.NODE_ENV !== 'test' &&
+    !process.env.NODE_TEST_CONTEXT &&
+    !('pkg' in process)
+) {
     try {
         require.resolve('pino-pretty');
         usePretty = true;
