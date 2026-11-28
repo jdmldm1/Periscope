@@ -95,7 +95,7 @@ retina:
   enabled: true
   image:
     repository: ghcr.io/microsoft/retina/retina-agent
-    tag: v0.0.2
+    tag: v1.3.3
     pullPolicy: IfNotPresent
   metricsPort: 10093
   resources:

@@ -13,9 +13,9 @@ permissions:
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}/periscope
-  ZARF_VERSION: v0.75.1
-  ORAS_VERSION: 1.2.0
-  GRYPE_VERSION: v0.117.0
+  ZARF_VERSION: v1.0.1
+  ORAS_VERSION: 1.4.0
+  GRYPE_VERSION: v0.122.1
   APP_VERSION: 1.4.0
   LEFTHOOK: '0'
 

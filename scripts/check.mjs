@@ -19,7 +19,7 @@ const IMAGES = {
     helmUnittest: 'helmunittest/helm-unittest:4.3.0-1.2.1',
     powershell: 'mcr.microsoft.com/powershell:7.4-alpine-3.20',
 };
-const ZARF_VERSION = 'v0.83.0';
+const ZARF_VERSION = 'v1.0.1';
 const PSSA_VERSION = '1.24.0';
 const SEMGREP_PACKS = [
     'p/javascript',

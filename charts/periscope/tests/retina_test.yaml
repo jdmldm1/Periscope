@@ -19,4 +19,4 @@ tests:
           value: 0
       - equal:
           path: spec.template.spec.containers[0].image
-          value: ghcr.io/microsoft/retina/retina-agent:v0.0.2
+          value: ghcr.io/microsoft/retina/retina-agent:v1.3.3

@@ -31,6 +31,7 @@ export default defineConfig({
               stderr: 'pipe',
               env: {
                   PORT: '30080',
+                  AUTH_ENABLED: 'false',
               },
           },
 });

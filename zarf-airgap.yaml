@@ -25,7 +25,7 @@ components:
 
     images:
       - ghcr.io/jdmldm1/periscope:1.4.0
-      - ghcr.io/microsoft/retina/retina-agent:v0.0.2
+      - ghcr.io/microsoft/retina/retina-agent:v1.3.3
 
     charts:
       - name: periscope
